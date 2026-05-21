@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model artifacts (optional — uncomment to exclude)
+# models/*.joblib
+
+# Data (optional — uncomment to exclude generated data)
+# data/*.csv
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
